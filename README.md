@@ -1,5 +1,4 @@
 # Linux Cluster Monitoring Agent
-The Linux Cluster Monitoring Agent is a tool that allows users to monitor 
 1. Linux Cluster Monitoring Agent (Linux and SQL) In-progress
 2. Core Java Apps In-progress
 3. Python Data Analytics In-progress
@@ -8,8 +7,7 @@ The Linux Cluster Monitoring Agent is a tool that allows users to monitor
 6. Cloud/DevOps In-progress
 
 # Introduction
-(about 100-150 words)
-Discuss the design of the project. What does this project/product do? Who are the users? What are the technologies you have used? (e.g. bash, docker, git, etc..)
+The Linux Cluster Monitoring Agent is a tool that allows users to monitor 
 
 # Quick Start
 Use markdown code block for your quick-start commands
@@ -33,9 +31,10 @@ Shell script description and usage (use markdown code block for script usage)
 - queries.sql (describe what business problem you are trying to resolve)
 
 ## Database Modeling
-Describe the schema of each table using markdown table syntax (do not put any sql code)
-- `host_info`
-- `host_usage`
+The database, host_data, consists of two tables, host_info and host_usage.
+The host_info table stores the hardware. hardware./nodes specifications are assumed to stay constant:
+
+The host_usage table contains the following information and is added to every minute by every node, in order to keep resource usage information upt-to-date and to track usage over time:
 
 # Test
 How did you test your bash scripts DDL? What was the result?
